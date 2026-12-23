@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-rounded, "SF Pro Rounded", "Segoe UI", system-ui, sans-serif;
+  --font-display: ui-rounded, "Arial Rounded MT Bold", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at 20% 0%, #fef3c7, #fde68a 60%, #fcd34d);
+  font-family: var(--font-sans);
+}
